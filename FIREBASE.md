@@ -15,7 +15,7 @@ Supabase → Firebase 전환 후 남은 설정/이전 절차입니다.
 1. 프로젝트 생성 → **Firestore Database** 생성 (리전: `asia-northeast3` 서울 권장)
 2. **Authentication → Sign-in method → 익명** 사용 설정
 3. 프로젝트 설정 → 내 앱 → **웹 앱 추가** → `firebaseConfig` 복사
-4. 허용 도메인: Authentication → 설정 → 승인된 도메인에 배포 도메인(`windowhyun.github.io`) 추가
+4. 허용 도메인: Authentication → 설정 → 승인된 도메인에 배포 도메인(`freedobby-0321.github.io`) 추가
 5. `app.js` 상단 `FIREBASE_CONFIG`의 `YOUR_*` 값을 교체
 
 ## 2. 보안 규칙 배포

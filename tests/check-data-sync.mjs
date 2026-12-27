@@ -120,7 +120,7 @@ if (dbOk && rows.length) {
 
 // ── 5. 배포된 사이트의 설정 일치 (경고만 — 배포 지연 가능) ──
 try {
-  const live = await fetch('https://windowhyun.github.io/matzip/app.js', { signal: AbortSignal.timeout(15000) });
+  const live = await fetch('https://freedobby-0321.github.io/matzip/app.js', { signal: AbortSignal.timeout(15000) });
   if (live.ok) {
     const t = await live.text();
     const liveProject = t.match(/projectId: '([^']+)'/)?.[1];
